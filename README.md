@@ -26,23 +26,43 @@ node, with the corresponding neuron ID in each of the MAOL / FAFB / BANC dataset
 
 | Path                 | Description                                              |
 | -------------------- | ------------------------------------------------------- |
-| `explore.ipynb`      | Exploration + solution notebook (pandas + networkx).    |
+| `solution_a_star_baseline.ipynb` | Exploration + solution notebook (pandas + networkx). |
 | `star_solution.csv`  | Final output: matched neuron IDs across the three datasets. |
 | `requirements.txt`   | Python dependencies.                                    |
 | `Data/`              | Edge-list CSVs — **not tracked** (see Data below).      |
 
 ## Setup
 
+**1. Create and activate a virtual environment (Python 3.14)**
+
+macOS / Linux:
+
 ```bash
-# 1. Create and activate a virtual environment (Python 3.14)
 python3 -m venv .venv
 source .venv/bin/activate
+```
 
-# 2. Install dependencies
+Windows (PowerShell):
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+> If PowerShell blocks the script with a "running scripts is disabled" error, run
+> `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, then activate again.
+> In `cmd.exe` use `.\.venv\Scripts\activate.bat` instead.
+
+**2. Install dependencies**
+
+```bash
 pip install -r requirements.txt
+```
 
-# 3. Launch the notebook
-jupyter notebook explore.ipynb   # or open it in VS Code
+**3. Launch the notebook**
+
+```bash
+jupyter notebook solution_a_star_baseline.ipynb   # or open it in VS Code
 ```
 
 ## Data
