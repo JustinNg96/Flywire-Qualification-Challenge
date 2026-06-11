@@ -43,9 +43,9 @@ These two failures are the same wall seen from both sides: a structural fingerpr
 ## How to reproduce
 
 1. Download the three edge lists into `data/`, keeping their original filenames:
-   - MAOL: https://storage.googleapis.com/flywire-data/internship_projects/edge_lists/maol_1.1_edge_list.csv
-   - FAFB: https://storage.googleapis.com/flywire-data/internship_projects/edge_lists/fafb_783_edge_list.csv
-   - BANC: https://storage.googleapis.com/flywire-data/internship_projects/edge_lists/banc_626_edge_list.csv
+   - maol_1.1_edge_list.csv
+   - fafb_783_edge_list.csv
+   - banc_626_edge_list.csv
 2. Install the dependencies: `pip install pandas networkx matplotlib`
 3. Run the notebook `solution.ipynb` from top to bottom.
 4. What to expect: star sizes 1,872 (MAOL), 2,062 (FAFB), 733 (BANC); shared N = 733; all three report `clean star: True`; `network.csv` written with 733 rows.
