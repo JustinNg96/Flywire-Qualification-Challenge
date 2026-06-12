@@ -43,13 +43,13 @@ These two failures are the same wall seen from both sides: a structural fingerpr
 ## How to reproduce
 
 1. Download the three edge lists into `data/`, keeping their original filenames:
-   - maol_1.1_edge_list.csv
-   - fafb_783_edge_list.csv
-   - banc_626_edge_list.csv
+   - MAOL
+   - FAFB
+   - BANC
 2. Install the dependencies: `pip install pandas networkx matplotlib`
 3. Run the notebook `solution.ipynb` from top to bottom.
 4. What to expect: star sizes 1,872 (MAOL), 2,062 (FAFB), 733 (BANC); shared N = 733; all three report `clean star: True`; `network.csv` written with 733 rows.
-5. `network.csv` is written to the repository root, and the two figures are written to `figures/`.
+5. `network.csv` is written to the repository root, and the notebook figures are written to `figures/` (the 3D mesh image is captured separately from the Codex 3D viewer).
 
 ## What is in this repository
 
@@ -57,4 +57,4 @@ These two failures are the same wall seen from both sides: a structural fingerpr
 - `README.md`: this file.
 - `science.md`: the one-page scientific report on the biology.
 - `solution.ipynb`: the narrated notebook, with the dropped fingerprint attempt and the star solution.
-- `figures/`: two figures written by the notebook, `star_sizes.png` (largest clean star per dataset) and `star_schematic.png` (the star structure).
+- `figures/`: `star_sizes.png` (largest clean star per dataset) and `fafb_circuit_graph.png` (the identified circuit as a network graph), both written by the notebook, plus `fafb_meshes.png` (Codex 3D meshes of the FAFB neurons, captured from the Codex 3D viewer).

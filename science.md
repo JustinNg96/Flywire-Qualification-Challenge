@@ -4,6 +4,10 @@
 
 The largest shared structure is a directed star: a single hub neuron projecting to many leaf neurons, with no edges among the leaves. The same star, of size N = 733, is present in the MAOL, FAFB, and BANC datasets. Because a star is fixed in structure by the number of its leaves alone, any two clean stars of equal size are isomorphic by construction. This property is what made the structure recoverable across three independently reconstructed connectomes.
 
+![FAFB identified circuit](figures/fafb_circuit_graph.png)
+
+*Figure 1. The identified circuit in FAFB, drawn from network.csv. CT1 (centre) sends to all 732 leaves, with no edges among the leaves, so the induced subgraph is a clean directed star.*
+
 ## The matched hubs
 
 Within a star, only the hub carries identity. The leaves form an interchangeable independent set and can be replaced by any equivalent set of the same size without affecting the match. The three hubs are distinct cell types:
@@ -19,6 +23,10 @@ The three hubs differ in cell type, neurotransmitter, and brain region, so the c
 ## Reading the FAFB hub
 
 The FAFB hub is the easiest of the three to read, and the best studied. It is CT1, a large GABAergic wide-field amacrine neuron with arbors in both the medulla and the lobula of the optic lobe. CT1 is one of the highest-out-degree neurons in the FAFB brain.
+
+![Codex 3D meshes of the FAFB neurons](figures/fafb_meshes.png)
+
+*Figure 2. Codex 3D meshes (FAFB v783) of the constituent neurons: CT1, the large cell filling the optic lobe, with four leaf neurons and the 53 synapses connecting them.*
 
 CT1 is also well studied functionally. Its arbor is split into one compartment per visual column, and each compartment is electrically isolated and acts almost on its own, so one wide-field cell works like many columnar ones (Meier and Borst, 2019). In the OFF (dark-edge) motion pathway, CT1 takes excitatory input from Tm1 and Tm9 and sends back inhibitory GABA onto the direction-selective T5 neurons, which sharpens their tuning through the GABA-receptor subunit Rdl (Braun et al., 2023). In line with how widely it connects, CT1 is one of only three inputs present on Tm9 in every optic-lobe column (Cornean et al., 2024).
 
